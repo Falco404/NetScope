@@ -17,7 +17,7 @@ dependencies = [
 # `uv sync` is declarative, so an opt-in extra means a plain `uv sync` *uninstalls*
 # pytest and ruff from a working environment (uv then fails `uv run pytest` with
 # "Failed to spawn: pytest").
-dev = ["pytest>=8", "ruff>=0.9", "httpx>=0.27"]
+dev = ["pytest>=8", "ruff>=0.9", "httpx>=0.29.0"]
 
 [build-system]
 requires = ["hatchling"]
