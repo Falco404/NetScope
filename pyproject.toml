@@ -9,7 +9,7 @@ requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",
     "uvicorn>=0.30",
-    "zeroconf>=0.154.0",
+    "zeroconf>=0.154.1",
 ]
 
 [dependency-groups]
